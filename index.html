@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Receita fácil e fofinha de bolo de cenoura com cobertura cremosa de chocolate. Ingredientes simples e passo a passo detalhado." />
+  <title>Bolo de Cenoura com Cobertura de Chocolate — Receita Clássica</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="hero__tag">Receita da vovó</p>
+      <h1 class="hero__title">
+        Bolo de Cenoura
+        <span class="hero__subtitle">com cobertura cremosa de chocolate</span>
+      </h1>
+      <p class="hero__lead">
+        Fofinho, dourado e irresistível — o clássico brasileiro que combina
+        com café da tarde, aniversários e qualquer dia que mereça ser doce.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <figure class="cake-image">
+      <img src="bolo-cenoura.jpg"
+           alt="Bolo de cenoura fatiado com calda brilhante de chocolate sobre uma tábua de madeira"
+           width="1280" height="896" />
+    </figure>
+
+    <section class="info-grid" aria-label="Informações da receita">
+      <div class="info-card">
+        <p class="info-card__label">Preparo</p>
+        <p class="info-card__value">20 min</p>
+      </div>
+      <div class="info-card">
+        <p class="info-card__label">Forno</p>
+        <p class="info-card__value">40 min</p>
+      </div>
+      <div class="info-card">
+        <p class="info-card__label">Rende</p>
+        <p class="info-card__value">10 fatias</p>
+      </div>
+    </section>
+
+    <section class="ingredients">
+      <article class="card card--bolo">
+        <h2>🥕 Ingredientes do bolo</h2>
+        <ul>
+          <li>3 cenouras médias (cerca de 250 g)</li>
+          <li>3 ovos</li>
+          <li>1 xícara (chá) de óleo</li>
+          <li>2 xícaras (chá) de açúcar</li>
+          <li>2 e 1/2 xícaras (chá) de farinha de trigo</li>
+          <li>1 colher (sopa) de fermento em pó</li>
+          <li>1 pitada de sal</li>
+        </ul>
+      </article>
+
+      <article class="card card--choco">
+        <h2>🍫 Cobertura de chocolate</h2>
+        <ul>
+          <li>3 colheres (sopa) de chocolate em pó</li>
+          <li>3 colheres (sopa) de açúcar</li>
+          <li>1 colher (sopa) de manteiga</li>
+          <li>1/2 xícara (chá) de leite</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="steps">
+      <h2>Modo de preparo</h2>
+      <ol>
+        <li>Preaqueça o forno a 180°C e unte uma forma com manteiga e farinha.</li>
+        <li>No liquidificador, bata as cenouras picadas, os ovos e o óleo até obter um creme homogêneo.</li>
+        <li>Em uma tigela grande, misture o açúcar, a farinha e o sal. Despeje o creme do liquidificador e mexa bem.</li>
+        <li>Acrescente o fermento por último, com movimentos suaves para não perder o ar da massa.</li>
+        <li>Despeje na forma e leve ao forno por cerca de 40 minutos, até dourar e o palito sair limpo.</li>
+        <li>Para a cobertura: leve todos os ingredientes ao fogo baixo, mexendo até engrossar levemente.</li>
+        <li>Despeje a calda quente sobre o bolo ainda morno e sirva com café fresquinho. ☕</li>
+      </ol>
+
+      <div class="cta-wrapper">
+        <button id="btnApetite" class="btn-apetite" type="button">
+          🍰 Bom apetite!
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Feito com 🥕 e muito carinho · Receita Bolo de Cenoura</p>
+  </footer>
+
+  <script>
+    document.getElementById('btnApetite').addEventListener('click', function () {
+      alert('Bom apetite! Prepare o café!');
+    });
+  </script>
+
+</body>
+</html>

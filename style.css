@@ -1,0 +1,338 @@
+/* =========================================
+   Receita Bolo de Cenoura - style.css
+   Paleta: creme, laranja cenoura, marrom chocolate
+   ========================================= */
+
+:root {
+  --bg: #fdf6ec;
+  --text: #3d2a1f;
+  --muted: #7a5a48;
+  --card: #ffffff;
+  --border: #ecd9c2;
+
+  --primary: #e87a2b;        /* laranja cenoura */
+  --primary-glow: #f5a35a;
+  --secondary: #4a2c1a;      /* marrom chocolate */
+  --secondary-dark: #2e1a10;
+
+  --gradient-warm: linear-gradient(135deg, #f5a35a, #e87a2b);
+  --gradient-choco: linear-gradient(135deg, #4a2c1a, #2e1a10);
+
+  --shadow-soft: 0 10px 30px -12px rgba(74, 44, 26, 0.35);
+  --shadow-glow: 0 20px 50px -20px rgba(232, 122, 43, 0.5);
+
+  --radius: 1rem;
+  --radius-lg: 1.5rem;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+}
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: var(--gradient-warm);
+  color: #fff;
+  padding: 4rem 1.5rem 6rem;
+  text-align: center;
+}
+
+.hero__inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero__tag {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  opacity: 0.9;
+  margin-bottom: 1rem;
+}
+
+.hero__title {
+  font-size: clamp(2.25rem, 6vw, 4.5rem);
+  font-weight: 800;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hero__subtitle {
+  display: block;
+  font-size: clamp(1.1rem, 2.5vw, 1.75rem);
+  font-weight: 600;
+  margin-top: 0.75rem;
+  opacity: 0.95;
+}
+
+.hero__lead {
+  margin-top: 1.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  opacity: 0.95;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1024px;
+  width: 92%;
+  margin: -3rem auto 4rem;
+  padding: 0;
+}
+
+/* ===== IMAGEM PRINCIPAL ===== */
+.cake-image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--card);
+  box-shadow: var(--shadow-glow);
+}
+
+/* ===== INFO GRID ===== */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.info-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+
+.info-card__label {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.info-card__value {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-top: 0.5rem;
+}
+
+/* ===== INGREDIENTES (2 cards) ===== */
+.ingredients {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 768px) {
+  .ingredients {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+.card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.card--bolo {
+  background: var(--card);
+}
+.card--bolo h2 {
+  color: var(--primary);
+}
+
+.card--choco {
+  background: var(--gradient-choco);
+  color: #fff;
+}
+
+.card ul {
+  list-style: none;
+}
+
+.card ul li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.card--choco ul li {
+  border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+.card ul li:last-child {
+  border-bottom: none;
+}
+
+.card ul li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.1rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.card--choco ul li::before {
+  background: #fff;
+}
+
+/* ===== MODO DE PREPARO ===== */
+.steps {
+  margin-top: 3rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+@media (min-width: 768px) {
+  .steps {
+    padding: 2.5rem;
+  }
+}
+
+.steps h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  color: var(--secondary);
+  margin-bottom: 2rem;
+}
+
+.steps ol {
+  list-style: none;
+  counter-reset: passo;
+}
+
+.steps ol li {
+  counter-increment: passo;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.steps ol li::before {
+  content: counter(passo);
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--gradient-warm);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-soft);
+}
+
+/* ===== BOTÃO ===== */
+.cta-wrapper {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.btn-apetite {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--gradient-warm);
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: var(--shadow-glow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-apetite:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+.btn-apetite:active {
+  transform: scale(0.97);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  border-top: 1px solid var(--border);
+  background: rgba(236, 217, 194, 0.4);
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ===== RESPONSIVO MOBILE ===== */
+@media (max-width: 640px) {
+  .hero {
+    padding: 3rem 1rem 5rem;
+  }
+  .card,
+  .steps {
+    padding: 1.5rem;
+  }
+  .steps ol li {
+    font-size: 1rem;
+    gap: 1rem;
+  }
+  .steps ol li::before {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1rem;
+  }
+}
